@@ -4,7 +4,7 @@
 
 I’m pursuing an MS in Business Analytics at the University of Arizona after more than ten years in banking, including commercial lending and credit risk. I’m seeking roles in credit risk and financial analysis where I can help teams evaluate proposals, set budgets and measure results.
 
-[Tableau Public](https://public.tableau.com/app/profile/hanyu.chen8758/vizzes)
+[Tableau Public](https://public.tableau.com/app/profile/hanyu.chen8758/vizzes) · [LinkedIn](https://www.linkedin.com/in/hanyu-chen-87abb042b/)
 
 ## Featured Work
 
