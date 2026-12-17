@@ -49,7 +49,7 @@ These three course cases show how I approach decisions in banking and retail.
 
 ## Training and Credentials
 
-- [DataCamp Power BI certificates](power-bi/) · [Tableau training story](https://public.tableau.com/app/profile/hanyu.chen8758/viz/PowerBITrainingCertifications_17906575532080/PowerBIStory) — Introduction to Power BI, Introduction to DAX in Power BI and Data Visualization in Power BI.
+- [DataCamp Power BI certificates](power-bi/) · [Power BI for Business Analysis on Tableau Public](https://public.tableau.com/app/profile/hanyu.chen8758/viz/PowerBITrainingCertifications_17906575532080/PowerBIStory) — Introduction to Power BI, Introduction to DAX in Power BI and Data Visualization in Power BI.
 - [Adobe Express training and badges](adobe/) — Data Storytelling and Product Pitch with Generative AI.
 
 ## How I Use AI
