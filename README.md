@@ -1,51 +1,59 @@
-# mis561-portfolio
-Portfolio of projects from my DATA VISUALIZATION course. This will include the completion of assignments in excel, tableau, powerBI through datacamp, adobe express, and various AI tools.
-# Initial E-Commerce Profitability Analysis
-Develop a basic profitability set of dashboards and explain your design, a link(https://public.tableau.com/views/Book1_17894545987150/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) to your published Tableau workbook. If I were doing this again, I'll do this more quick.
-# Account Portfolio Analysis
-Business Question: How can Southwest Office Solutions improve account profitability based on customer discounts and net contributions?
-Tableau Dashboard: https://public.tableau.com/views/Book1_17894545987150/AccountPortfolioDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-One thing I would change: If I did this again, I would explore customer-level discount patterns in more detail to better understand which accounts are driving losses.
+# Hanyu Chen | Credit Risk & Financial Analytics
 
-Introduction to Power BI, Completed: September 29, 2026. https://public.tableau.com/views/PowerBITrainingCertifications_17906575532080/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link . In Flex 3, I had to manually prepare and match data from different Excel sheets before using it in Tableau. In Power BI, I can create relationships between tables so the data works together automatically without combining everything into one table first. For this type of recurring analysis, I would choose Power BI because the relationships make the data model easier to maintain and update. Tableau is still useful when my main goal is creating and presenting visualizations.
+## About Me
 
-Introduction to DAX in Power BI, Completed: October 5, 2026, https://public.tableau.com/app/profile/hanyu.chen8758/viz/PowerBITrainingCertifications_17906575532080/PowerBIStory . Tableau Story: In Flex 4, I calculated net contribution for each customer by subtracting the service cost from the total profit and showed it in my Account Portfolio Dashboard. In Power BI, I would use a measure to add up these amounts because the total needs to change when I filter by tier or segment. This would help Marcus compare different customer groups himself without asking me to make a new chart each time.
+I’m pursuing an MS in Business Analytics at the University of Arizona after more than ten years in banking, including commercial lending and credit risk. I’m seeking roles in credit risk and financial analysis where I can help teams evaluate proposals, set budgets and measure results.
 
-Data Visualization in Power BI, Completed: October 12, 2026, 
-https://public.tableau.com/views/PowerBITrainingCertifications_17906575532080/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-In this course, I learned how to improve data visualizations in Power BI. For example, I used conditional formatting to highlight products with low sales. This can help people quickly identify products that need attention. I also learned how to create KPI visuals to compare actual results with business targets. These skills can help managers understand business performance and make better decisions.
+[Tableau Public](https://public.tableau.com/app/profile/hanyu.chen8758/vizzes)
 
-Card Portfolio Review – Contactless Readiness，Completed: October 19, 2026, Business Question: Which non-contactless cards should Bear Down Bank replace early, and how much would it cost? 
-Tableau Dashboard:https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17924334375560/ExploratoryDash?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-If I did this again, I would make the chart labels clearer so the bank manager could understand the recommendation more easily.
+## Featured Work
 
+These three course cases show how I approach decisions in banking and retail.
 
-Wildcat Rewards Credit Card Analysis,Completed: October 26, 2026, Business Question: Which customer group should Bear Down Bank target first for the Wildcat Rewards credit card offer?
-Tableau Dashboard:https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930816464640/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-One Thing I Would Change: If I did this again, I would explore more customer characteristics to better understand which group to target.
+### Budget $1,688 to upgrade 211 cards early
 
+**Client:** Bear Down Bank · **For:** Director of Card Operations · **Decision:** Which cards warrant early replacement?
 
-**Nov 2, 2026 · Data Storytelling with Adobe Express**
+**Recommendation:** Replace the 211 non-contactless cards among the 3,639 cards with more than a year until expiration. At $8 each, the batch costs $1,688. Cards closer to expiration can follow the regular renewal schedule.
 
-Work sample for Jordan Ellis, VP of Card Growth at Bear Down Bank: prioritize Gen Z customers for the Wildcat Rewards offer because they have the largest eligible customer pool (128) but the lowest card penetration rate (38.64%).
+**Built with:** Excel and Tableau (replacement windows, state maps and dashboard navigation)
 
-[Work sample (PDF)](https://github.com/erichan95/mis561-portfolio/blob/main/adobe/chen-data-storytelling.pdf) ·
-[Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:d3a2b317-1c47-59cd-b769-6ceb2d93697a?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+[Explore the card portfolio](https://public.tableau.com/app/profile/hanyu.chen8758/viz/CardPortfolioReviewContactlessReadiness_17924334375560/ExploratoryDash)
 
-Design choice: I highlighted Gen Z in orange to draw attention to the target group. I used a bar chart to compare eligible customers and a second chart to show card penetration rates across generations. These visuals support the recommendation to prioritize Gen Z.
+### Test Wildcat Rewards with a random sample from 407 eligible customers
 
-Training completed: Nov 1, 2026
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** Who should receive the pilot mailing, and how should the bank measure its impact?
 
+**Recommendation:** Randomly assign eligible customers to a mailing group and a holdout group. Compare application rates over the same period. At a minimum FICO score of 670, 407 of 2,000 customers qualify. The generation charts describe current ownership. The experiment tests whether the mailing leads to more applications.
 
-**November 16, 2026 · Product Pitch with Generative AI in Adobe Express**
+**Built with:** Excel and Tableau (data relationships, customer-level calculations and a FICO parameter)
 
-Pitch to Jordan Ellis, VP of Card Growth at Bear Down Bank: approve a six-week first phase to analyze credit card growth opportunities and design a potential Wildcat Rewards pilot.
+[Explore the pilot selection criteria](https://public.tableau.com/app/profile/hanyu.chen8758/viz/CardGrowthAnalysisWildcatRewardsOffer_17930816464640/ExploratoryDashboard)
 
-[Pitch deck (PDF)](https://github.com/erichan95/mis561-portfolio/blob/main/adobe/chen-product-pitch.pdf) · [Adobe Express](https://express.adobe.com/publishedV2/urn:aaid:sc:US:8dbd2dc6-ffcd-596b-a138-2b7c86f5b2d2?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+### Review table discounts after a $16,937 loss
 
-Toughest objection: "Does low penetration really mean growth opportunity?"
-Answer: Not necessarily. Low penetration suggests potential opportunity, but does not guarantee demand. Many Gen Z customers are entering the workforce, which may create long-term growth potential. We recommend further analysis of customer needs and compliance before launching a pilot. Slide 4 addresses this concern.
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** Which product line should receive a margin review first?
 
-AI use: I used ChatGPT for guidance and help organizing written content. The AI-generated presentation was not satisfactory, so I manually revised most of the slides, including the text, charts, and layout. Data analysis and interpretation were based on Tableau results. No confidential customer-level data was shared with AI.
+**Recommendation:** Start with tables and review the 40% discount tier first. Full-price table sales earned $12,779, while every discounted tier lost money. The 40% tier alone lost $15,482. Review pricing and costs before extending the same discount to new orders.
 
-Training completed: November 16, 2026.
+**Built with:** Excel and Tableau (interactive maps, scatterplots and profit comparisons)
+
+[Explore product profitability](https://public.tableau.com/app/profile/hanyu.chen8758/viz/ProductProfitabilityandDiscountAnalysis/ExploratoryDashboard)
+
+## More Work
+
+- [Account profitability](https://public.tableau.com/app/profile/hanyu.chen8758/viz/Book1_17894545987150/AccountPortfolioDashboard) — Compare account contribution after service costs across sales tiers and discount levels.
+- [Retail profitability](https://public.tableau.com/app/profile/hanyu.chen8758/viz/week2Book102/profitabilitybylocationdashboard) — Explore how online order profitability varies by location.
+- [Adobe Express infographic](adobe/chen-data-storytelling.pdf) — This early proposal focused on Gen Z. I revised the pilot above because a gap in card ownership alone cannot establish demand or justify age-based targeting.
+- [Client pitch](adobe/chen-product-pitch.pdf) — Propose a six-week analysis of card growth opportunities and address the limits of using penetration as a signal of demand.
+
+## Training and Credentials
+
+- [DataCamp Power BI certificates](power-bi/) · [Tableau training story](https://public.tableau.com/app/profile/hanyu.chen8758/viz/PowerBITrainingCertifications_17906575532080/PowerBIStory) — Introduction to Power BI, Introduction to DAX in Power BI and Data Visualization in Power BI.
+- [Adobe Express training and badges](adobe/) — Data Storytelling and Product Pitch with Generative AI.
+
+## How I Use AI
+
+I use ChatGPT to review dashboard layouts, check calculations and challenge recommendations. I check suggestions against the underlying evidence before using them. For example, I kept the generation charts for context and changed the pilot design to measure response directly.
+
+[AI Fluency certificate and working approach](ai/)
